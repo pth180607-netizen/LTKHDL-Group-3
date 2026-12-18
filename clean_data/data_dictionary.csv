@@ -1,0 +1,50 @@
+﻿Cột,Nhóm,Kiểu,Ý nghĩa,Giá trị hợp lệ / quy ước,Số giá trị khác nhau,Số ô thiếu,Min,Max,Giá trị phổ biến
+hotel,Gốc,category,Loại khách sạn,Resort Hotel | City Hotel,2,0,,,"City Hotel, Resort Hotel"
+is_canceled,Gốc,int64,Đặt phòng có bị hủy không,1 = hủy (Canceled + No-Show); 0 = không hủy (Check-Out). Khớp tuyệt đối với reservation_status,2,0,0,1,
+lead_time,Gốc,int64,Số ngày từ ngày đặt đến ngày đến,>= 0; lớn nhất 737 (đặt đoàn sớm); dùng lead_time_group để nhóm,479,0,0,737,
+arrival_date_year,Gốc,int64,Năm đến,2015–2017,3,0,2015,2017,
+arrival_date_month,Gốc,str,Tháng đến (tên tiếng Anh),January–December; dùng arrival_month_num để sắp xếp,12,0,,,"August, July, May, October"
+arrival_date_week_number,Gốc,int64,Số tuần trong năm theo hệ thống gốc,KHÔNG dùng: không theo chuẩn tuần ISO (mục 3.7),53,0,1,53,
+arrival_date_day_of_month,Gốc,int64,Ngày trong tháng khi đến,1–31,31,0,1,31,
+stays_in_weekend_nights,Gốc,int64,"Số đêm cuối tuần (T7, CN)",>= 0,17,0,0,19,
+stays_in_week_nights,Gốc,int64,Số đêm trong tuần (T2–T6),>= 0,35,0,0,50,
+adults,Gốc,int64,Số người lớn,">= 0; tối đa 55 (đoàn, giữ nguyên)",14,0,0,55,
+children,Gốc,int64,Số trẻ em,>= 0; 4 ô thiếu đã điền 0 (mục 3.2),5,0,0,10,
+babies,Gốc,int64,Số em bé,>= 0,5,0,0,10,
+meal,Gốc,category,Gói ăn,BB (ăn sáng) | HB (nửa suất) | FB (cả ngày) | SC (không gói; đã gộp Undefined),4,0,,,"BB, HB, SC, FB"
+country,Gốc,category,Quốc tịch (mã ISO 3 ký tự),"'Unknown' = thiếu (488 dòng, 464 ở Resort Hotel); KHÔNG phải một quốc gia",178,0,,,"PRT, GBR, FRA, ESP"
+market_segment,Gốc,category,Phân khúc thị trường,Online TA | Offline TA/TO | Direct | Groups | Corporate | Complementary | Aviation | Undefined (2 dòng),8,0,,,"Online TA, Offline TA/TO, Groups, Direct"
+distribution_channel,Gốc,category,Kênh phân phối,TA/TO | Direct | Corporate | GDS | Undefined (5 dòng),5,0,,,"TA/TO, Direct, Corporate, GDS"
+is_repeated_guest,Gốc,int64,Khách quen,1 = có; 0 = không,2,0,0,1,
+previous_cancellations,Gốc,int64,Số lần khách đã hủy trước đây,>= 0,15,0,0,26,
+previous_bookings_not_canceled,Gốc,int64,Số lần đặt trước đây không hủy,>= 0,73,0,0,72,
+reserved_room_type,Gốc,category,Mã loại phòng được đặt (ẩn danh),"A, B, C, ...; chỉ là mã, không có ý nghĩa thứ bậc",10,0,,,"A, D, E, F"
+assigned_room_type,Gốc,category,Mã loại phòng được xếp,Chỉ biết sau khi khách đến: không dùng để giải thích việc hủy,12,0,,,"A, D, E, F"
+booking_changes,Gốc,int64,Số lần thay đổi đặt phòng,>= 0,21,0,0,21,
+deposit_type,Gốc,category,Loại đặt cọc,"No Deposit | Non Refund | Refundable. Non Refund có tỷ lệ hủy ~95% (bất thường, mục 3.3.4)",3,0,,,"No Deposit, Non Refund, Refundable"
+agent,Gốc,int64,Mã đại lý đặt phòng,0 = không qua đại lý (KHÔNG phải đại lý số 0); dùng has_agent,334,0,0,535,
+days_in_waiting_list,Gốc,int64,Số ngày chờ xác nhận,>= 0,128,0,0,391,
+customer_type,Gốc,category,Loại khách,Transient | Transient-Party | Contract | Group,4,0,,,"Transient, Transient-Party, Contract, Group"
+adr,Gốc,float64,Giá phòng trung bình mỗi đêm (EUR) = doanh thu lưu trú / số đêm,NaN ở 2 dòng adr_invalid; = 0 khi 0 đêm (theo định nghĩa); của đơn hủy chỉ là giá niêm yết,8877,2,0.0,510.0,
+required_car_parking_spaces,Gốc,int64,Số chỗ đỗ xe yêu cầu,>= 0,5,0,0,8,
+total_of_special_requests,Gốc,int64,Số yêu cầu đặc biệt,>= 0,6,0,0,5,
+reservation_status,Gốc,category,Trạng thái cuối,Check-Out | Canceled | No-Show. Là KẾT CỤC: không dùng làm biến dự báo hủy (rò rỉ),3,0,,,"Check-Out, Canceled, No-Show"
+reservation_status_date,Gốc,datetime64[us],Ngày trạng thái cuối được ghi,"datetime; với Check-Out = ngày đến + số đêm (99,96%)",926,0,2014-10-17 00:00:00,2017-09-14 00:00:00,
+dup_group_size,Cờ chất lượng,int64,Số dòng giống hệt nhau (cả 32 cột gốc) trong nhóm của dòng này,1 = không trùng; >= 2 = có bản sao (mục 3.3). KHÔNG dùng drop_duplicates() trên file này,73,0,1,180,
+is_first_in_dup_group,Cờ chất lượng,int64,Dòng đầu tiên của nhóm giống hệt nhau,"1 = giữ; lọc ==1 để có bộ ""bỏ bản sao""",2,0,0,1,
+has_agent,Dẫn xuất,int64,Có đặt qua đại lý,1 = có; 0 = không,2,0,0,1,
+has_company,Dẫn xuất,int64,Có đặt qua công ty (cột company gốc đã bỏ),1 = có; 0 = không,2,0,0,1,
+total_guests,Dẫn xuất,int64,adults + children + babies,>= 0; 0 thì no_guest_recorded = 1,15,0,0,55,
+total_nights,Dẫn xuất,int64,stays_in_weekend_nights + stays_in_week_nights,>= 0; 0 thì is_same_day_stay = 1,45,0,0,69,
+is_same_day_stay,Cờ chất lượng,int64,Lưu trú 0 đêm (nhận và trả trong ngày),1 nếu total_nights = 0 (mục 3.4). Loại khi phân tích số đêm / ADR,2,0,0,1,
+no_guest_recorded,Cờ chất lượng,int64,Không ghi nhận khách nào,1 nếu total_guests = 0 (mục 3.5). Loại khi phân tích quy mô khách,2,0,0,1,
+minors_without_adult,Cờ chất lượng,int64,Có trẻ em / em bé nhưng 0 người lớn,1 nếu adults = 0 và children + babies > 0,2,0,0,1,
+adr_invalid,Cờ chất lượng,int64,ADR sai (âm hoặc >= 1000) và đã đặt NaN,1 ở đúng 2 dòng (mục 3.6),2,0,0,1,
+adr_zero,Cờ chất lượng,int64,ADR = 0 dù có >= 1 đêm,1 nếu adr = 0 và total_nights > 0 (mục 3.6). Loại khi tính ADR / doanh thu,2,0,0,1,
+arrival_month_num,Dẫn xuất,int64,Tháng đến dạng số,1–12,12,0,1,12,
+arrival_date,Dẫn xuất,datetime64[us],Ngày đến (ghép năm–tháng–ngày),datetime; 2015-07-01 → 2017-08-31,793,0,2015-07-01 00:00:00,2017-08-31 00:00:00,
+arrival_year_month,Dẫn xuất,datetime64[us],Ngày đầu tháng của ngày đến,datetime; dùng cho chuỗi thời gian theo tháng,26,0,2015-07-01 00:00:00,2017-08-01 00:00:00,
+season,Dẫn xuất,str,Mùa (bán cầu Bắc),"Đông (12,1,2) | Xuân (3–5) | Hè (6–8) | Thu (9–11)",4,0,,,"Hè, Xuân, Thu, Đông"
+has_children,Dẫn xuất,int64,Có trẻ em hoặc em bé,1 nếu children + babies > 0,2,0,0,1,
+lead_time_group,Dẫn xuất,category,Nhóm thời gian đặt trước,Categorical CÓ THỨ TỰ: 0–7 ngày < 8–30 ngày < 31–90 ngày < 91–180 ngày < >180 ngày,5,0,,,"31–90 ngày, 91–180 ngày, >180 ngày, 0–7 ngày"
+room_changed,Dẫn xuất,int64,Loại phòng được xếp khác loại đã đặt,1 = khác. Chỉ biết sau khi khách đến,2,0,0,1,
