@@ -1,0 +1,244 @@
+{
+  "name": "Hotel_Phan3",
+  "compatibilityLevel": 1601,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "tables": [
+      {
+        "name": "Bookings",
+        "lineageTag": "bfb05da0-1aa8-5164-861d-cdb4b95b1edb",
+        "columns": [
+          {
+            "name": "hotel",
+            "dataType": "string",
+            "sourceColumn": "hotel",
+            "summarizeBy": "none",
+            "lineageTag": "b186ea2b-f9bd-5156-9d63-72b850bc8e68"
+          },
+          {
+            "name": "arrival_date_year",
+            "dataType": "int64",
+            "sourceColumn": "arrival_date_year",
+            "summarizeBy": "none",
+            "lineageTag": "4c66edb2-433d-58ea-a730-2c163fbb4829",
+            "formatString": "0"
+          },
+          {
+            "name": "market_segment",
+            "dataType": "string",
+            "sourceColumn": "market_segment",
+            "summarizeBy": "none",
+            "lineageTag": "59f395a8-f118-5eff-ab17-6bd00f3a6a76"
+          },
+          {
+            "name": "lead_time_group",
+            "dataType": "string",
+            "sourceColumn": "lead_time_group",
+            "summarizeBy": "none",
+            "lineageTag": "c448d29d-0345-5338-9adf-fe7297fab930",
+            "sortByColumn": "lead_order"
+          },
+          {
+            "name": "lead_time",
+            "dataType": "int64",
+            "sourceColumn": "lead_time",
+            "summarizeBy": "none",
+            "lineageTag": "f3be7f23-69c8-5171-a886-3f45000ae86d",
+            "formatString": "0"
+          },
+          {
+            "name": "stay_group",
+            "dataType": "string",
+            "sourceColumn": "stay_group",
+            "summarizeBy": "none",
+            "lineageTag": "43585395-e4e6-523d-86cf-a0a8ac468696",
+            "sortByColumn": "stay_order"
+          },
+          {
+            "name": "total_nights",
+            "dataType": "int64",
+            "sourceColumn": "total_nights",
+            "summarizeBy": "none",
+            "lineageTag": "2dda42e6-f362-5bd0-aab5-813144b3f1a1",
+            "formatString": "0"
+          },
+          {
+            "name": "guest_group",
+            "dataType": "string",
+            "sourceColumn": "guest_group",
+            "summarizeBy": "none",
+            "lineageTag": "a18b5e41-79f3-5a72-81cd-24d48108b107"
+          },
+          {
+            "name": "total_guests",
+            "dataType": "int64",
+            "sourceColumn": "total_guests",
+            "summarizeBy": "none",
+            "lineageTag": "2283de76-575e-5a26-9388-d68939e4605a",
+            "formatString": "0"
+          },
+          {
+            "name": "country_name",
+            "dataType": "string",
+            "sourceColumn": "country_name",
+            "summarizeBy": "none",
+            "lineageTag": "68a0c7f8-96c9-5c98-b685-49d000ebab5a"
+          },
+          {
+            "name": "is_canceled",
+            "dataType": "int64",
+            "sourceColumn": "is_canceled",
+            "summarizeBy": "none",
+            "lineageTag": "5fc32494-2898-5fe4-af7c-9488bfd3b7ee",
+            "formatString": "0"
+          },
+          {
+            "name": "reservation_status",
+            "dataType": "string",
+            "sourceColumn": "reservation_status",
+            "summarizeBy": "none",
+            "lineageTag": "1ba61cfd-b4fe-557c-b43e-9aee3fa8616d"
+          },
+          {
+            "name": "is_first_in_dup_group",
+            "dataType": "int64",
+            "sourceColumn": "is_first_in_dup_group",
+            "summarizeBy": "none",
+            "lineageTag": "43834207-5df5-5fe0-ba7b-e9c9e993674b",
+            "formatString": "0"
+          },
+          {
+            "name": "deposit_type",
+            "dataType": "string",
+            "sourceColumn": "deposit_type",
+            "summarizeBy": "none",
+            "lineageTag": "a748e202-0a50-58ca-a8eb-635cd40f0e1d"
+          },
+          {
+            "name": "no_guest_recorded",
+            "dataType": "int64",
+            "sourceColumn": "no_guest_recorded",
+            "summarizeBy": "none",
+            "lineageTag": "923da88d-7aa3-557b-9c5a-c52d3ca8083c",
+            "formatString": "0"
+          },
+          {
+            "name": "is_same_day_stay",
+            "dataType": "int64",
+            "sourceColumn": "is_same_day_stay",
+            "summarizeBy": "none",
+            "lineageTag": "17735ccf-5645-598e-bbdf-ba4c58011ebc",
+            "formatString": "0"
+          },
+          {
+            "name": "adr_invalid",
+            "dataType": "int64",
+            "sourceColumn": "adr_invalid",
+            "summarizeBy": "none",
+            "lineageTag": "53c48d9c-dd3b-5541-9ded-72d5bf16a014",
+            "formatString": "0"
+          },
+          {
+            "name": "trang_thai_loc",
+            "dataType": "string",
+            "sourceColumn": "trang_thai_loc",
+            "summarizeBy": "none",
+            "lineageTag": "9c2e0096-25e5-5a87-8d38-8df1357f3916"
+          },
+          {
+            "name": "stay_order",
+            "dataType": "int64",
+            "sourceColumn": "stay_order",
+            "summarizeBy": "none",
+            "lineageTag": "0a0921b3-3fa3-5902-a59d-b48a40b0f36a",
+            "formatString": "0",
+            "isHidden": true
+          },
+          {
+            "name": "lead_order",
+            "dataType": "int64",
+            "sourceColumn": "lead_order",
+            "summarizeBy": "none",
+            "lineageTag": "a4d34718-cfdb-5186-bc7f-f80c27e7da6f",
+            "formatString": "0",
+            "isHidden": true
+          }
+        ],
+        "measures": [
+          {
+            "name": "Tong luot dat",
+            "expression": "COUNTROWS(Bookings)",
+            "formatString": "#,0",
+            "lineageTag": "58f290ad-b155-5aba-aa0b-0d84171a4a66"
+          },
+          {
+            "name": "Luot huy",
+            "expression": "SUM(Bookings[is_canceled])",
+            "formatString": "#,0",
+            "lineageTag": "6d4d8735-a4d8-5c2d-a0db-2ae88fb437c6"
+          },
+          {
+            "name": "Ty le huy",
+            "expression": "DIVIDE([Luot huy], [Tong luot dat])",
+            "formatString": "0.00%",
+            "lineageTag": "c66e9179-c402-576a-be50-6b0ceff53d75"
+          },
+          {
+            "name": "Luot khong huy",
+            "expression": "[Tong luot dat] - [Luot huy]",
+            "formatString": "#,0",
+            "lineageTag": "05df6240-7fe2-559b-9dc8-afc1d9e00e1e"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Bookings",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(BookingCsvPath), [Delimiter=\",\", Columns=20, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Types = Table.TransformColumnTypes(Headers, {{\"hotel\", type text}, {\"arrival_date_year\", Int64.Type}, {\"market_segment\", type text}, {\"lead_time_group\", type text}, {\"lead_time\", Int64.Type}, {\"stay_group\", type text}, {\"total_nights\", Int64.Type}, {\"guest_group\", type text}, {\"total_guests\", Int64.Type}, {\"country_name\", type text}, {\"is_canceled\", Int64.Type}, {\"reservation_status\", type text}, {\"is_first_in_dup_group\", Int64.Type}, {\"deposit_type\", type text}, {\"no_guest_recorded\", Int64.Type}, {\"is_same_day_stay\", Int64.Type}, {\"adr_invalid\", Int64.Type}, {\"trang_thai_loc\", type text}, {\"stay_order\", Int64.Type}, {\"lead_order\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Types"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      }
+    ],
+    "expressions": [
+      {
+        "name": "BookingCsvPath",
+        "kind": "m",
+        "expression": "\"C:\\Hotel_Booking\\03_powerbi_bookings.csv\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"BookingCsvPath\", \"Bookings\"]"
+      }
+    ]
+  }
+}
