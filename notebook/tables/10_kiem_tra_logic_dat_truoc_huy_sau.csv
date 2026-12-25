@@ -1,7 +1,7 @@
 ﻿,so_luot,ty_le_%
-Tổng số lượt hủy,23985,100.0
+Tổng số lượt hủy,44224,100.0
 Hủy nhưng không có thời gian đặt trước hợp lệ (lead_time < 0),0,0.0
 Hủy nhưng không xác định được ngày đặt,0,0.0
 VÔ LÝ: ngày hủy TRƯỚC ngày đặt,0,0.0
 VÔ LÝ: ngày hủy SAU ngày khách đến,0,0.0
-"Hủy ngay trong ngày đặt (hợp lý, đặt xong hủy luôn)",3237,13.495934959349592
+"Hủy ngay trong ngày đặt (hợp lý, đặt xong hủy luôn)",7170,16.212916063675834
